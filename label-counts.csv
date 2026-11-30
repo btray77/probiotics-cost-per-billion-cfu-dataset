@@ -1,0 +1,13 @@
+label,for,strains,billions_per_dose,billions_at_manufacture,count_basis,price_usd,pack_count,doses_per_day,price_note,cost_per_day_usd,cost_per_billion_usd,seller,read_on
+Culturelle Digestive Daily,human,Lactobacillus rhamnosus GG (LGG),10,,printed,17.99,30,1,$17.99 for 30,0.5997,0.0600,https://culturelle.com/,2026-11-18
+Align 24/7 Digestive Support,human,Bifidobacterium longum 35624,0.01,1,bestby,39.99,42,1,$39.99 for 42 (Kroger),0.9521,95.2143,https://www.kroger.com/,2026-11-18
+Seed DS-01 Daily Synbiotic,human,24 strains in four blends,53.6,,afu,49.99,60,2,$49.99 for 60 (30 days),1.6663,0.0311,https://seed.com/daily-synbiotic,2026-11-18
+Ritual Synbiotic+,human,LGG and BB-12,11,,printed,54,30,1,$54.00 for 30 (regular price),1.8000,0.1636,https://ritual.com/,2026-11-18
+Garden of Life Once Daily Women's,human,16 strains,50,,printed,36.79,30,1,$36.79 for 30,1.2263,0.0245,https://www.gardenoflife.com/,2026-11-18
+Jarrow Fem-Dophilus,human,"L. rhamnosus GR-1, L. reuteri RC-14",1,,bestby,24.99,30,1,$24.99 for 30,0.8330,0.8330,https://jarrow.com/,2026-11-18
+Culturelle Women's Healthy Balance,human,"LGG, L. crispatus LBV 88, L. rhamnosus LBV 96, L. gasseri LBV 150N, L. jensenii LBV 116",15,,printed,,,1,Canada label; no US price read,,,https://culturelleprobiotic.ca/,2026-11-18
+Florastor,human,Saccharomyces boulardii CNCM I-745 (250 mg),,,none,22.99,20,1,$22.99 for 20 (Kroger),1.1495,,https://www.kroger.com/,2026-11-18
+Purina FortiFlora (canine),dog,Enterococcus faecium SF68 (min 1 x 10^8 CFU per gram),,,none,30.99,30,1,$30.99 for 30 (Petco),1.0330,,https://www.petco.com/,2026-11-18
+Nutramax Proviable-DC,dog,7 strains,5,,printed,19.82,30,1,$19.82 for 30 (Petco),0.6607,0.1321,https://www.petco.com/,2026-11-18
+Visbiome Vet Advanced GI Care,dog,8 strains,225,,printed,66.95,30,1,$66.95 for 30 packets,2.2317,0.0099,https://visbiomevet.com/,2026-11-18
+Zesty Paws Probiotic Bites,dog,"Bacillus coagulans, Bacillus subtilis, Saccharomyces boulardii",3,,printed,33.3,90,1,$0.37 each at 90 chews,0.3700,0.1233,https://zestypaws.com/,2026-11-18
